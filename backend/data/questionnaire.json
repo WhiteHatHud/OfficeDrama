@@ -1,0 +1,30 @@
+{
+  "questions": [
+    {
+      "id": "grievance",
+      "type": "free_text",
+      "prompt": "What's the office grievance? (e.g. 'people keep microwaving fish', 'my labeled lunch keeps disappearing')",
+      "required": true
+    },
+    {
+      "id": "location",
+      "type": "single_select",
+      "prompt": "Where will this sign live?",
+      "options": ["Kitchen", "Fridge", "Office door", "Meeting room", "Bathroom", "Shared desk", "Other"],
+      "required": true
+    },
+    {
+      "id": "spice_level",
+      "type": "single_select",
+      "prompt": "How spicy should it be?",
+      "options": ["Mildly Miffed", "Pointedly Polite", "Maximum Shade"],
+      "required": true
+    },
+    {
+      "id": "detail",
+      "type": "free_text",
+      "prompt": "Anything specific to reference? (No real names, please — the sign will keep it general.)",
+      "required": false
+    }
+  ]
+}

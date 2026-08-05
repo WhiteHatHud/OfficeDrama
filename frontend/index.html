@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passive-Aggressive Sign Maker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="app-header">
+      <h1>🪧 Passive-Aggressive Sign Maker</h1>
+      <p class="subtitle">For grievances too petty for a real HR complaint.</p>
+    </header>
+
+    <section id="chat" class="chat" aria-live="polite">
+      <!-- Chat bubbles injected by app.js -->
+    </section>
+
+    <form id="answer-form" class="answer-form">
+      <input
+        id="answer-input"
+        type="text"
+        placeholder="Type your answer..."
+        autocomplete="off"
+      />
+      <button type="submit">Send</button>
+    </form>
+
+    <section id="result" class="result hidden">
+      <img id="sign-image" alt="Your generated passive-aggressive sign" />
+      <a id="download-link" download="passive-aggressive-sign.png">
+        <button type="button">Download</button>
+      </a>
+      <button id="regenerate" type="button">Try another vibe</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
